@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Zakhar Bagaev
 
-<!--
-**zbagaev-dev/zbagaev-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year Information Systems and Technologies student at Moscow Polytechnic University and a participant at School 21. I'm building practical skills in Linux, programming, and infrastructure.
 
-Here are some ideas to get you started:
+## Technical skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Linux and Ubuntu
+- C and Python (fundamentals)
+- Git and GitHub
+- VirtualBox
+
+## Current focus
+
+- Linux system administration and troubleshooting
+- Python scripting and automation
+- Independent portfolio projects
+- Technical English
+
+## Projects
+
+- [Linux Server Health Monitor](https://github.com/zbagaev-dev/linux-server-health-monitor) — an AI-assisted Python learning project for monitoring basic Linux system health.
+
+I'm interested in entry-level remote opportunities in Linux support, IT support and infrastructure engineering.
