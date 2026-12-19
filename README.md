@@ -18,6 +18,6 @@ I'm a second-year Information Systems and Technologies student at Moscow Polytec
 
 ## Projects
 
-- [Linux Server Health Monitor](https://github.com/zbagaev-dev/linux-server-health-monitor) — an AI-assisted Python learning project for monitoring basic Linux system health.
+- [Linux Server Health Monitor](https://github.com/zbagaev-dev/linux-server-health-monitor) — a Python learning project for monitoring basic Linux system health.
 
 I'm interested in entry-level remote opportunities in Linux support, IT support and infrastructure engineering.
